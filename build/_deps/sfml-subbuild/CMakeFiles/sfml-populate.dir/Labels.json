@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/92e95e6190dde16ce921fb83fabe2637/sfml-populate.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/28158bff1cc15210f1fa334471c500d5/sfml-populate-complete.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-build.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-configure.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-download.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-install.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-patch.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-test.rule"
+		},
+		{
+			"file" : "C:/New folder/05/build/_deps/sfml-subbuild/CMakeFiles/e69a89e6713aae8214f7ac2f986993c5/sfml-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sfml-populate"
+		],
+		"name" : "sfml-populate"
+	}
+}

@@ -1,0 +1,5 @@
+# CMake generation dependency list for this directory.
+C:/New folder/05/build/_deps/sfml-src/src/SFML/Window/CMakeLists.txt
+C:/msys64/mingw64/share/cmake/Modules/FindOpenGL.cmake
+C:/msys64/mingw64/share/cmake/Modules/FindPackageHandleStandardArgs.cmake
+C:/msys64/mingw64/share/cmake/Modules/FindPackageMessage.cmake

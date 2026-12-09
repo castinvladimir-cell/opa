@@ -1,0 +1,10 @@
+^C:\NEW FOLDER\05\BUILD\_DEPS\SFML-SUBBUILD\CMAKEFILES\92E95E6190DDE16CE921FB83FABE2637\GENERATE.STAMP.RULE
+setlocal
+C:\msys64\mingw64\bin\cmake.exe "-SC:/New folder/05/build/_deps/sfml-subbuild" "-BC:/New folder/05/build/_deps/sfml-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/New folder/05/build/_deps/sfml-subbuild/sfml-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
